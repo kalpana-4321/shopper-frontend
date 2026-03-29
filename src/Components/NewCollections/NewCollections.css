@@ -1,0 +1,74 @@
+/* Container for the whole section */
+.new_collections {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 100px;
+    padding: 0 5%; /* Side padding for mobile breathing room */
+}
+
+/* Header Styling */
+.new_collections h1 {
+    color: #171717;
+    font-size: 50px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.new_collections hr {
+    width: 200px;
+    height: 6px;
+    border-radius: 10px;
+    background: #252525;
+    border: none;
+}
+
+/* --- THE GRID SYSTEM --- */
+.collections {
+    display: grid;
+    /* DEFAULT: 1 Column for Mobile */
+    grid-template-columns: 1fr; 
+    gap: 40px;
+    margin-top: 50px;
+    width: 100%;
+    max-width: 1200px; /* Keeps it centered on very wide screens */
+}
+
+/* --- IMAGE UNIFORMITY --- */
+/* This targets the img tag inside your Item component */
+.collections .item img {
+    width: 100%;
+    height: 450px;         /* Forces all images to the same height */
+    object-fit: cover;     /* Crops the image so it doesn't stretch */
+    object-position: top;  /* Focuses on the model's head/shoulders */
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.collections .item img:hover {
+    transform: scale(1.03);
+}
+
+/* --- MEDIA QUERIES --- */
+
+/* TABLET VIEW: 2 Columns */
+@media (min-width: 768px) {
+    .collections {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .new_collections h1 {
+        font-size: 40px;
+    }
+}
+
+/* DESKTOP VIEW: 3 Columns (As requested) */
+@media (min-width: 1024px) {
+    .collections {
+        grid-template-columns: repeat(3, 1fr); /* 3 items per row */
+    }
+    .collections .item img {
+        height: 500px; /* Taller look for big screens */
+    }
+}

@@ -1,0 +1,213 @@
+/* --- MAIN WRAPPER --- */
+.cartitems {
+    margin: 60px 10%;
+    padding-bottom: 50px;
+}
+
+/* --- TABLE SECTION --- */
+.cartitems-container {
+    overflow-x: auto; /* Allows horizontal swipe on small mobile */
+    margin-bottom: 40px;
+    -webkit-overflow-scrolling: touch;
+}
+
+.cartitems-format-main {
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr 0.5fr;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0px;
+    color: #454545;
+    font-size: 18px;
+    font-weight: 600;
+    min-width: 700px; /* Prevents column squishing */
+}
+
+.cartitems-format {
+    font-size: 15px;
+    font-weight: 500;
+    color: #5f5f5f;
+}
+
+.carticon-product-icon {
+    height: 60px;
+    width: 60px;
+    object-fit: contain;
+}
+
+.remove-icon-container {
+    display: flex;
+    justify-content: center;
+}
+
+.cartitems-remove-icon {
+    width: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cartitems-remove-icon:hover {
+    transform: scale(1.2);
+}
+
+.cartitems-quantity {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #ebebeb;
+    background: #fff;
+    border-radius: 4px;
+}
+
+/* --- BOTTOM SECTION (TOTALS & PROMO) --- */
+.cartitems-down {
+    display: flex;
+    margin: 60px 0px;
+    gap: 100px;
+    align-items: flex-start;
+}
+
+.cartitems-total {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.cartitems-total h1 {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.total-box {
+    background: #fbfbfb;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.cartitems-total-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0px;
+}
+
+.total-final {
+    font-size: 20px;
+    color: #1c1c1c;
+}
+
+.checkout-btn {
+    width: 100%;
+    max-width: 300px;
+    height: 58px;
+    outline: none;
+    border: none;
+    background: #ff4141;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.checkout-btn:hover {
+    background: #e03a3a;
+}
+
+/* --- PROMOCODE --- */
+.cartitems-promocode {
+    flex: 1;
+    font-weight: 500;
+}
+
+.cartitems-promocode p {
+    color: #555;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.cartitems-promobox {
+    width: 100%;
+    max-width: 450px;
+    height: 55px;
+    background-color: #f3f3f3;
+    display: flex;
+    align-items: center;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.cartitems-promobox input {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    flex: 1;
+    padding-left: 20px;
+}
+
+.cartitems-promobox button {
+    width: 120px;
+    height: 100%;
+    font-size: 16px;
+    background: #1c1c1c;
+    color: white;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+}
+
+.cartitems-promobox button:hover {
+    background: #333;
+}
+
+/* --- RESPONSIVE MEDIA QUERIES --- */
+
+@media (max-width: 1200px) {
+    .cartitems {
+        margin: 40px 5%;
+    }
+    .cartitems-down {
+        gap: 50px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .cartitems-down {
+        flex-direction: column; /* Stacked: Promo first, then Totals */
+        gap: 50px;
+    }
+    
+    .cartitems-promocode, .cartitems-total {
+        width: 100%;
+    }
+    
+    .cartitems-promobox {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 800px) {
+    .cartitems-format-main {
+        font-size: 14px;
+        min-width: 650px; /* Still maintains table feel but swipable */
+    }
+    
+    .checkout-btn {
+        max-width: 100%; /* Button fills screen width on mobile */
+    }
+    
+    .cartitems-total h1 {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cartitems {
+        margin: 20px 10px;
+    }
+    .cartitems-promobox button {
+        width: 100px;
+        font-size: 14px;
+    }
+}

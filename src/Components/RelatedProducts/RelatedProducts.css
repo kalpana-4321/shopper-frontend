@@ -1,0 +1,99 @@
+.relatedproducts{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    height: 90vh;
+}
+ .relatedproducts h1{
+    color:#171717;
+    font-size: 50px;
+    font-weight: 600;
+ }
+  .relatedproducts hr{
+    width: 200px;
+    height: 6px;
+    border-radius: 10px;
+    background: #252525;
+  }
+    .relatedproducts-item{
+        margin-top: 50px;
+        display: flex;
+        gap: 30px;
+    }
+  /* Container styling */
+.relatedproducts {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 40px 20px; /* Padding for mobile breathing room */
+    min-height: auto; /* Changed from 90vh to allow content to grow */
+}
+
+/* Heading styling */
+.relatedproducts h1 {
+    color: #171717;
+    font-size: 50px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Decorative line styling */
+.relatedproducts hr {
+    width: 200px;
+    height: 6px;
+    border-radius: 10px;
+    background: #252525;
+    border: none;
+}
+
+/* Item Grid/Flex container */
+.relatedproducts-item {
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap; /* Allows items to wrap to next line on smaller screens */
+    justify-content: center; /* Centers items in the row */
+    gap: 30px;
+    width: 100%;
+    max-width: 1280px; /* Keeps the content from spreading too far on wide screens */
+}
+
+/* Tablet and Laptop Responsive Adjustments */
+@media (max-width: 1280px) {
+    .relatedproducts h1 {
+        font-size: 40px;
+    }
+    
+    .relatedproducts-item {
+        gap: 20px;
+    }
+}
+
+/* Mobile Screen Responsive Adjustments */
+@media (max-width: 800px) {
+    .relatedproducts {
+        padding: 20px 10px;
+    }
+
+    .relatedproducts h1 {
+        font-size: 30px;
+    }
+
+    .relatedproducts hr {
+        width: 120px;
+        height: 4px;
+    }
+
+    .relatedproducts-item {
+        margin-top: 30px;
+        gap: 15px; /* Tighter gap for smaller screens */
+    }
+}
+
+/* Extra Small Screens (Phones) */
+@media (max-width: 480px) {
+    .relatedproducts-item {
+        gap: 10px;
+    }
+}

@@ -1,0 +1,115 @@
+.newsletter{
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    padding: 40px 20px;
+    margin-bottom: 100px;
+    background: linear-gradient(180deg,#fde1ff 0%,#e1ffea22 60%);
+    gap: 25px;
+    text-align: center;
+}
+
+/* TITLE */
+.newsletter h1{
+    color: #454545;
+    font-size: 50px;
+    font-weight: 600;
+}
+
+/* TEXT */
+.newsletter p{
+    color: #454545;
+    font-size: 18px;
+}
+
+/* INPUT BOX CONTAINER */
+.newsletter div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    width: 100%;
+    max-width: 700px;
+    height: 60px;
+    border-radius: 50px;
+    border: 1px solid #e3e3e3;
+    overflow: hidden;
+}
+
+/* INPUT */
+.newsletter input{
+    flex: 1;
+    padding-left: 20px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+/* BUTTON */
+.newsletter div button{
+    width: 180px;
+    height: 100%;
+    border: none;
+    background: black;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* ===== TABLET ===== */
+@media (max-width: 900px){
+    .newsletter h1{
+        font-size: 36px;
+    }
+
+    .newsletter p{
+        font-size: 16px;
+    }
+
+    .newsletter div{
+        height: 55px;
+    }
+
+    .newsletter div button{
+        width: 150px;
+        font-size: 14px;
+    }
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 500px){
+
+    .newsletter{
+        width: 90%;
+        padding: 30px 15px;
+    }
+
+    .newsletter h1{
+        font-size: 26px;
+    }
+
+    .newsletter p{
+        font-size: 14px;
+    }
+
+    /* STACK INPUT + BUTTON */
+    .newsletter div{
+        flex-direction: column;
+        height: auto;
+        border-radius: 10px;
+    }
+
+    .newsletter input{
+        width: 100%;
+        padding: 15px;
+    }
+
+    .newsletter div button{
+        width: 100%;
+        height: 45px;
+        border-radius: 0;
+    }
+}

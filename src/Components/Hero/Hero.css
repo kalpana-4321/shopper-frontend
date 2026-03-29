@@ -1,0 +1,229 @@
+.hero {
+    height: 100vh;
+    background: linear-gradient(180deg, #fde1ff, #e1ffea22 60%);
+    display: flex;
+}
+
+.hero-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px; /* Reduced gap for tighter text look */
+    padding-left: 180px;
+    line-height: 1.1;
+}
+
+.hero-left h2 {
+    color: #090909;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.hero-left p {
+    color: #171717;
+    font-size: 80px; /* Adjusted size to match the screenshot better */
+    font-weight: 700;
+    margin: 0;
+}
+
+.hero-hand-icon {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.hero-hand-icon img {
+    width: 105px;
+}
+
+/* THE BUTTON STYLES */
+.hero-latest-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 280px;
+    height: 70px;
+    border-radius: 75px;
+    margin-top: 30px;
+    background: #ff4141;
+    color: white; /* Forces text to white */
+    font-size: 22px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.hero-latest-btn img {
+    width: 25px; /* Shrinks the arrow to fit inside the button */
+}
+
+.hero-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-right img {
+    width: 550px; 
+}
+ .hero {
+    height: 100vh;
+    background: linear-gradient(180deg, #fde1ff, #e1ffea22 60%);
+    display: flex;
+}
+
+.hero-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    padding-left: 180px;
+    line-height: 1.1;
+}
+
+.hero-left h2 {
+    color: #090909;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.hero-left p {
+    color: #171717;
+    font-size: 80px; 
+    font-weight: 700;
+    margin: 0;
+}
+
+.hero-hand-icon {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.hero-hand-icon img {
+    width: 105px;
+}
+
+.hero-latest-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 280px;
+    height: 70px;
+    border-radius: 75px;
+    margin-top: 30px;
+    background: #ff4141;
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.hero-latest-btn img {
+    width: 25px;
+}
+
+.hero-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-right img {
+    width: 550px; 
+}
+
+/* --- MEDIA QUERIES --- */
+
+/* Tablet & Smaller Laptops */
+@media (max-width: 1280px) {
+    .hero-left {
+        padding-left: 100px;
+    }
+    .hero-left p {
+        font-size: 60px;
+    }
+    .hero-hand-icon img {
+        width: 80px;
+    }
+    .hero-right img {
+        width: 450px;
+    }
+}
+
+/* Tablets (Portrait) */
+@media (max-width: 1024px) {
+    .hero {
+        height: auto; /* Allow content to dictate height */
+        padding: 60px 0;
+    }
+    .hero-left {
+        padding-left: 50px;
+    }
+    .hero-left p {
+        font-size: 50px;
+    }
+    .hero-right img {
+        width: 350px;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 800px) {
+    .hero {
+        flex-direction: column; /* Stack vertically */
+        text-align: center;
+        height: auto;
+    }
+
+    .hero-left {
+        padding: 40px 20px;
+        align-items: center; /* Center text and button */
+    }
+
+    .hero-hand-icon {
+        justify-content: center;
+    }
+
+    .hero-left h2 {
+        font-size: 20px;
+    }
+
+    .hero-left p {
+        font-size: 45px;
+    }
+
+    .hero-hand-icon img {
+        width: 60px;
+    }
+
+    .hero-latest-btn {
+        width: 220px;
+        height: 50px;
+        font-size: 16px;
+        margin-top: 20px;
+    }
+
+    .hero-right {
+        padding-bottom: 40px;
+    }
+
+    .hero-right img {
+        width: 80%; /* Scale image to fit mobile screen */
+    }
+}
+
+/* Extra Small Phones */
+@media (max-width: 480px) {
+    .hero-left p {
+        font-size: 36px;
+    }
+    .hero-left h2 {
+        font-size: 18px;
+    }
+}

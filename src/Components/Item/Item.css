@@ -1,0 +1,115 @@
+.item{
+    width:350px;
+
+}
+
+ .item p{
+    margin:6px 0px;
+ }
+
+  .item-prices{
+    display:flex;
+    gap: 20px;
+
+  }
+   .item-price-new{
+    color:#374151;
+    font-size: 18px;
+    font-weight: 600;
+   }
+    .item-price-old{
+        color:#8c8c8c;
+        font-size: 18px;
+        font-weight: 500;
+        text-decoration: line-through;
+    }
+     .item:hover{
+        transform:scale(1.05);
+        transition: 0.6s;
+     }
+     .item {
+    /* Remove fixed 350px. Use 100% to fill the grid cell */
+    width: 100%; 
+    max-width: 350px; /* Limits size on ultra-wide screens */
+    margin: 0 auto;
+    transition: 0.6s;
+}
+
+.item img {
+    width: 100%; /* Image scales with the container */
+    height: auto;
+    display: block;
+    border-radius: 8px; /* Optional: adds a cleaner look */
+}
+
+.item p {
+    margin: 10px 0px;
+    font-size: 16px;
+    color: #374151;
+    /* Keeps titles on one line to maintain grid alignment */
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.item-prices {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.item-price-new {
+    color: #374151;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.item-price-old {
+    color: #8c8c8c;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: line-through;
+}
+
+/* Hover effect: Only for devices that use a mouse (prevents sticky hover on mobile) */
+@media (hover: hover) {
+    .item:hover {
+        transform: scale(1.05);
+    }
+}
+
+/* --- Responsive Breakpoints --- */
+
+/* Tablets & Small Laptops */
+@media (max-width: 1024px) {
+    .item {
+        max-width: 280px;
+    }
+    .item-price-new, .item-price-old {
+        font-size: 16px;
+    }
+}
+
+/* Mobile Devices (Usually 2 items per row) */
+@media (max-width: 800px) {
+    .item p {
+        font-size: 14px;
+        margin: 6px 0;
+    }
+    .item-price-new {
+        font-size: 15px;
+    }
+    .item-price-old {
+        font-size: 13px;
+    }
+    .item-prices {
+        gap: 10px;
+    }
+}
+
+/* Very Small Phones */
+@media (max-width: 500px) {
+    .item {
+        max-width: 100%; 
+    }
+}
