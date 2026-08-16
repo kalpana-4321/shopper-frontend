@@ -13,6 +13,7 @@
 
 
 /Backend/node_modules
+/Backend/.env
 
 # misc
 .DS_Store
