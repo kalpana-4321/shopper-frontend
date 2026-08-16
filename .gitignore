@@ -11,6 +11,10 @@
 # production
 /build
 
+/Backend
+
+/Backend/node_modules
+
 # misc
 .DS_Store
 .env.local
