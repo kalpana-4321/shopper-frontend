@@ -14,7 +14,7 @@ export const LoginSignup = () => {
       alert("Please fill all required fields");
       return;
     }
-    const user = fetch("http://localhost:7000/auth/login", {
+    const user = fetch("https://backend-nz1l.onrender.com/auth/login", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

@@ -14,7 +14,7 @@ const getDefaultCart = () => {
 export const ShopContextProvider = ({ children }) => {
   const [cartItems, setCartItems] = useState(getDefaultCart());
   const userId = localStorage.getItem("nepbuy-userid");
-  const API_BASE_URL = "http://localhost:7000/auth";
+  const API_BASE_URL = "https://backend-nz1l.onrender.com/auth";
 
   useEffect(() => {
     if (userId) {
